@@ -1,0 +1,103 @@
+{
+  "vagas": [
+    {
+      "id": 1,
+      "imagem": "vaga-atendente.png",
+      "titulo": "Vaga para Atendente - Centro",
+      "categoria": "Comércio Local",
+      "resumo": "Loja de vestuário no coração de Catalão busca profissional com experiência em vendas.",
+      "detalhe": "Salário a combinar | Tempo Integral",
+      "whatsapp": "5562999999999",
+      "conteudoCompleto": "Estamos buscando um atendente proativo para nossa filial no centro de Catalão. \n\nRequisitos:\n- Experiência prévia em vendas\n- Ensino médio completo\n- Boa comunicação\n\nBenefícios:\n- Vale transporte\n- Comissão por metas atingidas."
+    },
+    {
+      "id": 2,
+      "imagem": "",
+      "titulo": "Técnico em Manutenção Industrial",
+      "categoria": "Indústria",
+      "resumo": "Empresa do setor automotivo contrata técnico para manutenção de máquinas.",
+      "detalhe": "Salário R$ 3.500 | Noturno",
+      "whatsapp": "5562888888888",
+      "conteudoCompleto": "Atuará na manutenção preventiva e corretiva de equipamentos. Necessário curso técnico e experiência com CNC."
+    }
+  ],
+  "noticias": [
+    {
+      "id": 1,
+      "imagem": "noticia-dimic.png",
+      "titulo": "Novas indústrias chegam ao DIMIC",
+      "categoria": "Economia",
+      "resumo": "Expansão do Distrito Mínero-Industrial de Catalão promete gerar mais de 200 empregos diretos neste semestre.",
+      "detalhe": "12 de Agosto de 2026",
+      "conteudoCompleto": "O prefeito anunciou hoje pela manhã a chegada de três novas empresas do setor logístico e de maquinário pesado ao DIMIC. As obras de instalação começam no próximo mês e a expectativa é que, até o final do ano, mais de 200 postos de trabalho diretos sejam abertos."
+    },
+    {
+      "id": 2,
+      "imagem": "",
+      "titulo": "Feira de Empregos acontece neste sábado",
+      "categoria": "Eventos",
+      "resumo": "Mais de 30 empresas estarão no Centro de Convenções para recrutar talentos.",
+      "detalhe": "10 de Agosto de 2026",
+      "conteudoCompleto": "A feira será das 9h às 17h com palestras e entrevistas rápidas. Traga seu currículo."
+    }
+  ],
+  "parceiros": [
+    {
+      "id": 1,
+      "nome": "Indústria Catalão",
+      "logo": "parceiro1.png",
+      "site": "https://industriacatalao.com.br",
+      "descricao": "Líder em manufatura na região."
+    },
+    {
+      "id": 2,
+      "nome": "Comércio Local",
+      "logo": "parceiro2.png",
+      "site": "https://comerciolocal.com",
+      "descricao": "Rede de lojas parceiras."
+    },
+    {
+      "id": 3,
+      "nome": "Escola Técnica",
+      "logo": "parceiro3.png",
+      "site": "https://escolatecnica.com",
+      "descricao": "Formando profissionais para o mercado."
+    },
+    {
+      "id": 4,
+      "nome": "Tech Solutions",
+      "logo": "parceiro4.png",
+      "site": "https://techsolutions.com",
+      "descricao": "Inovação em tecnologia."
+    }
+  ],
+  "colunistas": [
+    {
+      "id": 1,
+      "nome": "Dra. Maria Ferreira",
+      "foto": "colunista-maria.jpg",
+      "temas": ["Saúde", "Bem-estar", "Qualidade de Vida"],
+      "resumo": "Médica e especialista em saúde pública, escreve sobre bem-estar e prevenção de doenças.",
+      "data": "15 de Agosto de 2026",
+      "conteudoCompleto": "A saúde preventiva é o tema central da minha coluna. Neste artigo, falo sobre a importância de hábitos saudáveis no dia a dia. \n\nPraticar exercícios físicos regularmente, manter uma alimentação balanceada e cuidar da saúde mental são pilares fundamentais para uma vida longa e com qualidade. \n\nAlém disso, é essencial realizar check-ups periódicos e estar atento aos sinais que o corpo nos dá. A prevenção é sempre o melhor caminho."
+    },
+    {
+      "id": 2,
+      "nome": "João Oliveira",
+      "foto": "colunista-joao.jpg",
+      "temas": ["Tecnologia", "Inovação", "Startups"],
+      "resumo": "Empreendedor e entusiasta de tecnologia, compartilha tendências e novidades do mundo digital.",
+      "data": "12 de Agosto de 2026",
+      "conteudoCompleto": "O mercado de tecnologia está em constante evolução. Nesta coluna, trago uma análise sobre as principais tendências para os próximos anos. \n\nA inteligência artificial, a internet das coisas e a computação quântica são algumas das áreas que prometem revolucionar a forma como vivemos e trabalhamos. \n\nStartups brasileiras estão ganhando destaque global, e é importante ficar atento às oportunidades que surgem nesse cenário."
+    },
+    {
+      "id": 3,
+      "nome": "Prof. Carlos Mendes",
+      "foto": "colunista-carlos.jpg",
+      "temas": ["Educação", "Cultura", "Filosofia"],
+      "resumo": "Professor e filósofo, escreve sobre educação, cultura e o papel do conhecimento na sociedade.",
+      "data": "10 de Agosto de 2026",
+      "conteudoCompleto": "A educação é a base para uma sociedade mais justa e igualitária. Nesta coluna, discuto o papel da escola na formação de cidadãos críticos e conscientes. \n\nA filosofia nos ensina a questionar o mundo ao nosso redor e a buscar respostas para os grandes dilemas da humanidade. \n\nÉ fundamental que a educação esteja alinhada com as necessidades do século XXI, preparando os jovens para os desafios do futuro."
+    }
+  ]
+}

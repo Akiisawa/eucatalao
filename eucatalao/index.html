@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <base href="/eucatalao/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Básico -->
+    <title>eucatalao | Conectando Talentos e Negócios em Catalão</title>
+    <meta name="description" content="Encontre vagas de emprego, notícias e oportunidades em Catalão. Conectamos talentos e negócios para movimentar a economia local.">
+    <meta name="keywords" content="vagas Catalão, empregos Catalão, notícias Catalão, oportunidades Catalão, eucatalao">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.eucatalao.com.br/">
+
+    <!-- Open Graph (Facebook, LinkedIn, etc.) -->
+    <meta property="og:title" content="eucatalao | Conectando Talentos e Negócios em Catalão">
+    <meta property="og:description" content="Encontre vagas de emprego, notícias e oportunidades em Catalão. Conectamos talentos e negócios para movimentar a economia local.">
+    <meta property="og:image" content="https://www.eucatalao.com.br/assets/images/logo.png">
+    <meta property="og:url" content="https://www.eucatalao.com.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="eucatalao">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="eucatalao | Conectando Talentos e Negócios em Catalão">
+    <meta name="twitter:description" content="Encontre vagas de emprego, notícias e oportunidades em Catalão. Conectamos talentos e negócios.">
+    <meta name="twitter:image" content="https://www.eucatalao.com.br/assets/images/logo.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/png" href="/assets/images/logo.png">
+
+    <!-- Google AdSense (opcional - descomente quando tiver o código) -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body>  
+
+    <div id="header-placeholder"></div>
+
+    <main class="container content-area">
+        <section class="featured-post">
+            <span class="category-tag tag-destaque"><i class="fas fa-bolt"></i> O que está acontecendo</span>
+            <h1>Fique por dentro do Mercado de Catalão</h1>
+            <p>Descubra as oportunidades e as empresas que estão movimentando a nossa cidade todos os dias.</p>
+            <div style="margin-top: 20px;">
+                <a href="/pages/noticias.html" class="read-more-btn" style="margin-right: 15px;"><i class="fas fa-newspaper"></i> Ler as Notícias</a>
+                <a href="/pages/vagas.html" class="read-more-btn" style="background-color: transparent; border: 2px solid var(--orange-action); color: var(--orange-action) !important;"><i class="fas fa-briefcase"></i> Ver Vagas</a>
+            </div>
+        </section>
+
+        <!-- =================== ADS HORIZONTAL =================== -->
+        <div class="ad-container ad-horizontal">
+            <div class="ad-label">Publicidade</div>
+            <!-- Espaço para Google AdSense -->
+            <div class="ad-placeholder" id="ad-horizontal-placeholder">
+                <!-- Aqui será injetado o anúncio via JS ou manualmente -->
+                <div class="ad-content" style="min-height:90px; background: #f0ede8; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 0.9rem; border: 1px dashed #ccc;">
+                    <span><i class="fas fa-ad"></i> Seu anúncio aqui</span>
+                </div>
+            </div>
+            <!-- Se for usar AdSense, substitua a div acima por:
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXX"
+                 data-ad-slot="XXXXXXXXXX"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            -->
+        </div>
+
+        <div class="blog-layout">
+            <section class="feed-section">
+                <h2 class="section-title" id="vagas"><i class="fas fa-briefcase"></i> Últimas Vagas</h2>
+                <div id="vagas-container" class="post-grid">
+                    <!-- Carregado via JS -->
+                </div>
+
+                <h2 class="section-title" id="noticias" style="margin-top: 60px;"><i class="fas fa-newspaper"></i> Últimas Notícias</h2>
+                <div id="noticias-container" class="post-grid">
+                    <!-- Carregado via JS -->
+                </div>
+            </section>
+
+            <aside class="sidebar">
+                <div class="widget search-widget">
+                    <h3><i class="fas fa-search"></i> Buscar</h3>
+                    <form id="search-form">
+                        <input type="text" placeholder="Ex: Vendedor..." required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i> Ir</button>
+                    </form>
+                </div>
+
+                <!-- =================== ADS SIDEBAR =================== -->
+                <div class="widget ad-sidebar">
+                    <div class="ad-label">Publicidade</div>
+                    <div class="ad-placeholder" id="ad-sidebar-placeholder">
+                        <div class="ad-content" style="min-height:250px; background: #f0ede8; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 0.9rem; border: 1px dashed #ccc;">
+                            <span><i class="fas fa-ad"></i> Seu anúncio aqui</span>
+                        </div>
+                    </div>
+                    <!-- Para AdSense sidebar (300x250):
+                    <ins class="adsbygoogle"
+                         style="display:inline-block;width:300px;height:250px"
+                         data-ad-client="ca-pub-XXXXXX"
+                         data-ad-slot="YYYYYYYYYY"></ins>
+                    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+                    -->
+                </div>
+
+                <!-- WIDGET PARCEIROS -->
+                <div class="widget partners-widget">
+                    <h3><i class="fas fa-handshake"></i> Nossos Parceiros</h3>
+                    <div id="parceiros-container" class="partners-grid">
+                        <!-- Renderizado via JS -->
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="/assets/js/script.js" type="module"></script>
+</body>
+</html>

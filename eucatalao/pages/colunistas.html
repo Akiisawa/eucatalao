@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colunistas | eucatalao</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/png" href="/assets/images/logo.png">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="container content-area" style="margin-top: 150px;">
+        <!-- Cabeçalho -->
+        <div class="page-header">
+            <div class="page-header-left">
+                <h1 class="section-title"><i class="fas fa-users"></i> Nossos Colunistas</h1>
+                <p>Conheça nossos colunistas e acompanhe artigos sobre diversos temas.</p>
+            </div>
+            <div class="page-header-right">
+                <span class="vagas-count" id="colunistas-count">0 colunistas</span>
+            </div>
+        </div>
+
+        <!-- Barra de busca (opcional, para filtrar colunistas por nome ou tema) -->
+        <div class="filter-bar-advanced">
+            <div class="filter-row">
+                <div class="filter-group">
+                    <label for="busca-colunista"><i class="fas fa-search"></i> Buscar colunista</label>
+                    <input type="text" id="busca-colunista" placeholder="Digite o nome ou tema...">
+                </div>
+                <button class="btn-limpar-filtros" id="limparFiltrosColunistas"><i class="fas fa-undo"></i> Limpar</button>
+            </div>
+        </div>
+
+        <!-- Grid de colunistas -->
+        <div class="blog-layout">
+            <section class="feed-section feed-section-grid">
+                <div id="colunistas-container" class="post-grid grid-2-col">
+                    <!-- Renderizado via JS -->
+                </div>
+            </section>
+            <aside class="sidebar">
+                <!-- Widget de parceiros -->
+                <div class="widget partners-widget">
+                    <h3><i class="fas fa-handshake"></i> Nossos Parceiros</h3>
+                    <div id="parceiros-container" class="partners-grid">
+                        <!-- Renderizado via JS -->
+                    </div>
+                </div>
+
+                <!-- Espaço para anúncio -->
+                <div class="widget ad-widget">
+                    <div class="ad-placeholder">
+                        <i class="fas fa-ad"></i>
+                        <p>Espaço para anúncio</p>
+                        <small>Entre em contato para anunciar</small>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="/assets/js/script.js" type="module"></script>
+</body>
+</html>
